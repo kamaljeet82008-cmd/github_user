@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub User Finder</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>GitHub <span>User Finder</span></h1>
+
+        <p class="subtitle">
+            Search any GitHub username and get user details
+        </p>
+
+        <!-- Search -->
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Enter GitHub username...">
+
+            <button id="btn">Search</button>
+        </div>
+
+        <!-- Card -->
+        <div class="card">
+
+            <!-- Left -->
+            <div class="left">
+
+                <img
+                    id="avatar"
+                    src="https://avatars.githubusercontent.com/u/583231?v=4"
+                    class="profile">
+
+                <button class="profile-btn" id="profileBtn">
+                    <i class="fa-brands fa-github"></i>
+                    View Profile
+                </button>
+
+            </div>
+
+            <!-- Center -->
+            <div class="center">
+
+                <h2 id="name">Linus Torvalds</h2>
+
+                <h4 id="username">@torvalds</h4>
+
+                <p class="bio" id="bio">
+                    Frontend Developer
+                </p>
+
+                <div class="info">
+
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span id="location">Finland</span>
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-building"></i>
+                        <span id="company">Linux Foundation</span>
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-link"></i>
+                        <span id="website">github.com</span>
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-calendar"></i>
+                        <span id="joined">Jan 2020</span>
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Right -->
+            <div class="right">
+
+                <div class="stats">
+
+                    <div class="box">
+                        <i class="fa-solid fa-book"></i>
+                        <h3 id="repos">0</h3>
+                        <p>Repositories</p>
+                    </div>
+
+                    <div class="box">
+                        <i class="fa-solid fa-users"></i>
+                        <h3 id="followers">0</h3>
+                        <p>
+                            Followers
+                            <a id="followersLink"
+                               href="#"
+                               target="_blank">
+                                View
+                            </a>
+                        </p>
+                    </div>
+
+                    <div class="box">
+                        <i class="fa-solid fa-user-plus"></i>
+                        <h3 id="following">0</h3>
+                        <p>
+                            Following
+                            <a id="followingLink"
+                               href="#"
+                               target="_blank">
+                                View
+                            </a>
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="about">
+
+                    <h3>About</h3>
+
+                    <p id="about">
+                        Coding is a way of life.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
