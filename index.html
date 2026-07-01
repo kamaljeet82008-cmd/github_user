@@ -5,8 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GitHub User Finder</title>
 
+    <!-- CSS -->
     <link rel="stylesheet" href="index.css">
 
+    <!-- Font Awesome -->
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
@@ -14,38 +16,60 @@
 
     <div class="container">
 
-        <h1>GitHub <span>User Finder</span></h1>
+        <!-- Header -->
+        <div class="header">
 
-        <p class="subtitle">
-            Search any GitHub username and get user details
-        </p>
+            <h1>
+                GitHub <span>User Finder</span>
+            </h1>
+
+            <p class="subtitle">
+                Search any GitHub username and get user details
+            </p>
+
+            <!-- Theme Toggle -->
+            <div class="theme-toggle">
+                <i class="fa-solid fa-moon"></i>
+                <i class="fa-regular fa-circle"></i>
+            </div>
+
+        </div>
 
         <!-- Search -->
         <div class="search-box">
-            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
 
             <input
                 type="text"
                 id="search"
                 placeholder="Enter GitHub username...">
 
-            <button id="btn">Search</button>
+            <button id="btn">
+                Search
+            </button>
+
         </div>
 
-        <!-- Card -->
-        <div class="card">
+        <!-- Profile Card -->
+        <div class="card hide" id="card">
 
             <!-- Left -->
             <div class="left">
 
                 <img
                     id="avatar"
-                    src="https://avatars.githubusercontent.com/u/583231?v=4"
-                    class="profile">
+                    class="profile"
+                    src=""
+                    alt="profile">
 
-                <button class="profile-btn" id="profileBtn">
+                <button
+                    class="profile-btn"
+                    id="profileBtn">
+
                     <i class="fa-brands fa-github"></i>
                     View Profile
+
                 </button>
 
             </div>
@@ -53,34 +77,49 @@
             <!-- Center -->
             <div class="center">
 
-                <h2 id="name">Linus Torvalds</h2>
+                <div class="name-box">
 
-                <h4 id="username">@torvalds</h4>
+                    <h2 id="name"></h2>
 
-                <p class="bio" id="bio">
-                    Frontend Developer
-                </p>
+                    <i
+                        class="fa-solid fa-circle-check verified">
+                    </i>
+
+                </div>
+
+                <h4 id="username"></h4>
+
+                <p class="bio" id="bio"></p>
 
                 <div class="info">
 
                     <p>
                         <i class="fa-solid fa-location-dot"></i>
-                        <span id="location">Finland</span>
+
+                        <span id="location">
+                        </span>
                     </p>
 
                     <p>
                         <i class="fa-solid fa-building"></i>
-                        <span id="company">Linux Foundation</span>
+
+                        <span id="company">
+                        </span>
                     </p>
 
                     <p>
                         <i class="fa-solid fa-link"></i>
-                        <span id="website">github.com</span>
+
+                        <span id="website">
+                        </span>
                     </p>
 
                     <p>
                         <i class="fa-solid fa-calendar"></i>
-                        <span id="joined">Jan 2020</span>
+
+                        Joined
+                        <span id="joined">
+                        </span>
                     </p>
 
                 </div>
@@ -90,49 +129,99 @@
             <!-- Right -->
             <div class="right">
 
+                <!-- Stats -->
                 <div class="stats">
 
                     <div class="box">
+
                         <i class="fa-solid fa-book"></i>
-                        <h3 id="repos">0</h3>
-                        <p>Repositories</p>
+
+                        <h3 id="repos">
+                        </h3>
+
+                        <p>
+                            Repositories
+                        </p>
+
                     </div>
 
                     <div class="box">
+
                         <i class="fa-solid fa-users"></i>
-                        <h3 id="followers">0</h3>
+
+                        <h3 id="followers">
+                        </h3>
+
                         <p>
                             Followers
-                            <a id="followersLink"
-                               href="#"
-                               target="_blank">
-                                View
-                            </a>
                         </p>
+
+                        <a
+                            id="followersLink"
+                            target="_blank">
+
+                            View
+
+                        </a>
+
                     </div>
 
                     <div class="box">
+
                         <i class="fa-solid fa-user-plus"></i>
-                        <h3 id="following">0</h3>
+
+                        <h3 id="following">
+                        </h3>
+
                         <p>
                             Following
-                            <a id="followingLink"
-                               href="#"
-                               target="_blank">
-                                View
-                            </a>
                         </p>
+
+                        <a
+                            id="followingLink"
+                            target="_blank">
+
+                            View
+
+                        </a>
+
                     </div>
 
                 </div>
 
+                <!-- About -->
                 <div class="about">
 
-                    <h3>About</h3>
+                    <h3>
+                        About
+                    </h3>
 
                     <p id="about">
-                        Coding is a way of life.
                     </p>
+
+                    <hr>
+
+                    <div class="dates">
+
+                        <p>
+                            <strong>
+                                Account Created:
+                            </strong>
+
+                            <span id="created">
+                            </span>
+                        </p>
+
+                        <p>
+                            <strong>
+                                Last Updated:
+                            </strong>
+
+                            <span id="updated">
+                            </span>
+                        </p>
+
+                    </div>
 
                 </div>
 
@@ -140,8 +229,52 @@
 
         </div>
 
+        <!-- Recent Searches -->
+        <div class="recent">
+
+            <div class="recent-header">
+
+                <h3>
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    Recent Searches
+
+                </h3>
+
+                <button
+                    class="clear-btn"
+                    id="clearRecent">
+
+                    <i class="fa-regular fa-trash-can"></i>
+
+                </button>
+
+            </div>
+
+            <div
+                class="recent-list"
+                id="recentList">
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+
+            <p>
+                🤍 Made with ❤️ by
+                <span>
+                    Kamaljeet
+                </span>
+            </p>
+
+        </div>
+
     </div>
 
+    <!-- JS -->
     <script src="index.js"></script>
 
 </body>
